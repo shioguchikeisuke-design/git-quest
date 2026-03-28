@@ -1,11 +1,19 @@
+import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import Welcome from './pages/Welcome'
+import Login from './pages/Login'
+import StageSelect from './pages/StageSelect'
+import StageChallenge from './pages/StageChallenge'
+
 function App() {
   return (
-    <div id="welcome">
-      <h1> Welcome to Git Quest</h1>
-      <button id='click'> 
-       Start
-      </button>
-    </div>
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Welcome />} />
+        <Route path="/login" element={<Login />} />
+        <Route path="/stages" element={<StageSelect />} />
+        <Route path="/stagechallenge" element={<StageChallenge />} />
+      </Routes>
+    </BrowserRouter>
   )
 }
 
